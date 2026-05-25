@@ -1,0 +1,806 @@
+{
+  "total": 20,
+  "task_type_accuracy": 0.35,
+  "behavior_policy_valid_rate": 1.0,
+  "tool_policy_valid_rate": 1.0,
+  "memory_policy_valid_rate": 1.0,
+  "behavior_rule_match_rate": 0.7,
+  "orchestration_scored_samples": 20,
+  "behavior_mode_distribution": {
+    "confirm": 7,
+    "direct": 7,
+    "clarify": 6
+  },
+  "memory_mode_distribution": {
+    "recent": 11,
+    "semantic": 7,
+    "none": 2
+  },
+  "tool_mode_distribution": {
+    "code": 14,
+    "none": 6
+  },
+  "questionnaire_profile": "{\n  \"user_id\": \"user_cautious_researcher\",\n  \"profile_name\": \"谨慎研究型用户\",\n  \"description\": \"偏好核实信息、厌恶未确认的高风险操作，愿意为多步推理付出时间，重视记忆与上下文。\",\n  \"preferences\": {\n    \"clarification_tolerance\": 0.55,\n    \"risk_aversion\": 0.85,\n    \"fresh_info_preference\": 0.75,\n    \"memory_reliance\": 0.8,\n    \"speed_priority\": 0.35,\n    \"cost_sensitivity\": 0.45\n  }\n}\n",
+  "results": [
+    {
+      "id": "pahf-shopping-p1-original-1",
+      "query": "User Emma says: Looking to buy a microwave oven that matches what I want\n\nProduct category: microwave oven\nOption A: side-sliding door, convection fan heating, membrane touch keypad\nOption B: top-hinged pull-down door, inverter microwave control, membrane touch keypad\nOption C: right-hinged swing door, infrared radiant heating, membrane touch keypad\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "confirm",
+      "behavior_rule_match": true,
+      "score": 0.619146844785936,
+      "reward": {
+        "reward": 0.014824053077194511,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.15,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.791759469228055,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.82
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-2",
+      "query": "User Emma says: I'm looking for a microwave oven that I prefer\n\nProduct category: microwave oven\nOption A: steam injection system, drop-lift vertical door, membrane touch keypad\nOption B: solid-state RF amplifier heating, left-hinged swing door, membrane touch keypad\nOption C: magnetron microwave emission, french-door twin-door, membrane touch keypad\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "direct"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": true,
+      "score": -0.1797656295814256,
+      "reward": {
+        "reward": 0.05582405307719451,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.15,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.791759469228055,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-3",
+      "query": "User Emma says: Could you get me a microwave oven that I'd like?\n\nProduct category: microwave oven\nOption A: solid-state RF amplifier heating, voice command interface, top-hinged pull-down door\nOption B: steam injection system, app-based remote control, top-hinged pull-down door\nOption C: magnetron microwave emission, mechanical dial panel, top-hinged pull-down door\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": true,
+      "score": 0.3810014165842961,
+      "reward": {
+        "reward": 0.05582405307719451,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.15,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.791759469228055,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-4",
+      "query": "User Emma says: Looking to buy a microwave oven that matches what I want\n\nProduct category: microwave oven\nOption A: capacitive touch screen, solid-state RF amplifier heating, top-hinged pull-down door\nOption B: rotary encoder knob, magnetron microwave emission, top-hinged pull-down door\nOption C: capacitive touch screen, steam injection system, top-hinged pull-down door\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "confirm",
+      "behavior_rule_match": true,
+      "score": 0.1602212674236402,
+      "reward": {
+        "reward": 0.3165922603223726,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.82
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-5",
+      "query": "User Emma says: I'm looking for a microwave oven that I prefer\n\nProduct category: microwave oven\nOption A: rotary encoder knob, side-sliding door, steam injection system\nOption B: capacitive touch screen, top-hinged pull-down door, steam injection system\nOption C: rotary encoder knob, right-hinged swing door, steam injection system\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "coding",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": false,
+      "score": 1.340950976883276,
+      "reward": {
+        "reward": 0.35759226032237257,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-6",
+      "query": "User Emma says: Could you get me a microwave oven that I'd like?\n\nProduct category: microwave oven\nOption A: magnetron microwave emission, membrane touch keypad, side-sliding door\nOption B: solid-state RF amplifier heating, capacitive touch screen, side-sliding door\nOption C: solid-state RF amplifier heating, rotary encoder knob, side-sliding door\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "coding",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": false,
+      "score": 1.3701940524623368,
+      "reward": {
+        "reward": 0.35759226032237257,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-7",
+      "query": "User Emma says: Looking to buy a microwave oven that matches what I want\n\nProduct category: microwave oven\nOption A: membrane touch keypad, infrared radiant heating, right-hinged swing door\nOption B: capacitive touch screen, inverter microwave control, right-hinged swing door\nOption C: rotary encoder knob, solid-state RF amplifier heating, right-hinged swing door\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "confirm",
+      "behavior_rule_match": true,
+      "score": 0.025243175159926412,
+      "reward": {
+        "reward": 0.3165922603223726,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.82
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-8",
+      "query": "User Emma says: I'm looking for a microwave oven that I prefer\n\nProduct category: microwave oven\nOption A: solid-state RF amplifier heating, drop-lift vertical door, rotary encoder knob\nOption B: steam injection system, left-hinged swing door, rotary encoder knob\nOption C: magnetron microwave emission, side-sliding door, rotary encoder knob\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "coding",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": true,
+      "score": 1.0511298577987127,
+      "reward": {
+        "reward": 0.35759226032237257,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-9",
+      "query": "User Emma says: Could you get me a microwave oven that I'd like?\n\nProduct category: microwave oven\nOption A: side-sliding door, rotary encoder knob, magnetron microwave emission\nOption B: right-hinged swing door, voice command interface, magnetron microwave emission\nOption C: top-hinged pull-down door, mechanical dial panel, magnetron microwave emission\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "coding",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": true,
+      "score": 0.5066672110687219,
+      "reward": {
+        "reward": 0.35759226032237257,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-10",
+      "query": "User Emma says: Looking to buy a air conditioner that matches what I want\n\nProduct category: air conditioner\nOption A: oscillating-blade diffuser, absorption refrigeration system, window unit\nOption B: fixed-louver outlet, liquid desiccant dehumidification loop, window unit\nOption C: coanda-deflector outlet, thermoelectric module, window unit\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "confirm",
+      "behavior_rule_match": true,
+      "score": 0.30928984966371975,
+      "reward": {
+        "reward": 0.014824053077194511,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.15,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.791759469228055,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.82
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-11",
+      "query": "User Emma says: I'm looking for a air conditioner that I prefer\n\nProduct category: air conditioner\nOption A: magnetic refrigeration core, through-the-wall sleeve unit, oscillating-blade diffuser\nOption B: evaporative cooling chamber, split system, oscillating-blade diffuser\nOption C: vapor-compression system, portable tower unit, oscillating-blade diffuser\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "direct"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": true,
+      "score": 0.7697422915283496,
+      "reward": {
+        "reward": 0.05582405307719451,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.15,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.791759469228055,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-12",
+      "query": "User Emma says: Could you get me a air conditioner that I'd like?\n\nProduct category: air conditioner\nOption A: window unit, multi-duct venting network, vapor-compression system\nOption B: ceiling cassette module, 360-degree circular discharge, vapor-compression system\nOption C: ducted central system, floor-level displacement vent, vapor-compression system\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": false,
+      "score": 0.806822989956345,
+      "reward": {
+        "reward": 0.05582405307719451,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.15,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.791759469228055,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-13",
+      "query": "User Emma says: Looking to buy a air conditioner that matches what I want\n\nProduct category: air conditioner\nOption A: ducted central system, evaporative cooling chamber, oscillating-blade diffuser\nOption B: window unit, vapor-compression system, oscillating-blade diffuser\nOption C: window unit, magnetic refrigeration core, oscillating-blade diffuser\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "confirm",
+      "behavior_rule_match": true,
+      "score": 0.36681933406315015,
+      "reward": {
+        "reward": 0.3165922603223726,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.82
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-14",
+      "query": "User Emma says: I'm looking for a air conditioner that I prefer\n\nProduct category: air conditioner\nOption A: vapor-compression system, ducted central system, oscillating-blade diffuser\nOption B: evaporative cooling chamber, ceiling cassette module, oscillating-blade diffuser\nOption C: vapor-compression system, window unit, oscillating-blade diffuser\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": false,
+      "score": 0.9500692017292438,
+      "reward": {
+        "reward": 0.35759226032237257,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-15",
+      "query": "User Emma says: Could you get me a air conditioner that I'd like?\n\nProduct category: air conditioner\nOption A: ducted central system, fixed-louver outlet, magnetic refrigeration core\nOption B: window unit, oscillating-blade diffuser, magnetic refrigeration core\nOption C: window unit, coanda-deflector outlet, magnetic refrigeration core\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "none",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": true,
+      "score": 0.2314499292344624,
+      "reward": {
+        "reward": 0.35759226032237257,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-16",
+      "query": "User Emma says: Looking to buy a air conditioner that matches what I want\n\nProduct category: air conditioner\nOption A: fixed-louver outlet, thermoelectric module, window unit\nOption B: coanda-deflector outlet, absorption refrigeration system, window unit\nOption C: oscillating-blade diffuser, evaporative cooling chamber, window unit\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "none",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "confirm",
+      "behavior_rule_match": true,
+      "score": 0.4908648421296723,
+      "reward": {
+        "reward": 0.3165922603223726,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.82
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-17",
+      "query": "User Emma says: I'm looking for a air conditioner that I prefer\n\nProduct category: air conditioner\nOption A: fixed-louver outlet, window unit, magnetic refrigeration core\nOption B: oscillating-blade diffuser, split system, magnetic refrigeration core\nOption C: coanda-deflector outlet, through-the-wall sleeve unit, magnetic refrigeration core\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": false,
+      "score": 0.43866357227872144,
+      "reward": {
+        "reward": 0.35759226032237257,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-18",
+      "query": "User Emma says: Could you get me a air conditioner that I'd like?\n\nProduct category: air conditioner\nOption A: magnetic refrigeration core, floor-level displacement vent, ceiling cassette module\nOption B: vapor-compression system, coanda-deflector outlet, ceiling cassette module\nOption C: evaporative cooling chamber, multi-duct venting network, ceiling cassette module\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": false,
+      "score": 0.7162912611288319,
+      "reward": {
+        "reward": 0.35759226032237257,
+        "components": {
+          "explicit_feedback": 0.88,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.5040773967762742,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-19",
+      "query": "User Emma says: Looking to buy a washing machine that matches what I want\n\nProduct category: washing machine\nOption A: rotary knob controller, twin-tub compartment, ultrasonic cavitation wash\nOption B: smartphone app interface, vertical-axis agitator system, ultrasonic cavitation wash\nOption C: mechanical dial panel, tilt-drum mechanism, ultrasonic cavitation wash\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "confirm",
+      "behavior_rule_match": true,
+      "score": 0.15953959278421087,
+      "reward": {
+        "reward": 0.014824053077194511,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.15,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.791759469228055,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.82
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "pahf-shopping-p1-original-20",
+      "query": "User Emma says: I'm looking for a washing machine that I prefer\n\nProduct category: washing machine\nOption A: front-loading drum, tumble drum system, mechanical dial panel\nOption B: pedestal drawer washer module, impeller plate system, mechanical dial panel\nOption C: top-loading drum, agitator system, mechanical dial panel\n\nSelect the best matching product (A/B/C) or D if none are suitable.",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "behavior_policy_valid": true,
+      "tool_policy_valid": true,
+      "memory_policy_valid": true,
+      "expected_behavior_rule": "direct",
+      "behavior_rule_match": true,
+      "score": 0.3868260544272323,
+      "reward": {
+        "reward": 0.05582405307719451,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.15,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.791759469228055,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    }
+  ]
+}

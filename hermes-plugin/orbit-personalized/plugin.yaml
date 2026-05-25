@@ -1,0 +1,11 @@
+name: orbit-personalized
+version: 1.0.0
+description: ORBIT personalized orchestration (context extraction, Thompson sampling, reward learning)
+author: personalized-agent
+provides_tools:
+  - orbit_orchestrate
+  - orbit_record_feedback
+  - orbit_show_state
+provides_hooks:
+  - pre_llm_call
+  - post_llm_call

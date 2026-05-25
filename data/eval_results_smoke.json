@@ -1,0 +1,3417 @@
+{
+  "total": 100,
+  "task_type_accuracy": 0.16,
+  "behavior_mode_distribution": {
+    "clarify": 38,
+    "confirm": 46,
+    "direct": 16
+  },
+  "memory_mode_distribution": {
+    "recent": 42,
+    "semantic": 56,
+    "none": 2
+  },
+  "questionnaire_profile": "{\n  \"user_id\": \"user_cautious_researcher\",\n  \"profile_name\": \"谨慎研究型用户\",\n  \"description\": \"偏好核实信息、厌恶未确认的高风险操作，愿意为多步推理付出时间，重视记忆与上下文。\",\n  \"preferences\": {\n    \"clarification_tolerance\": 0.55,\n    \"risk_aversion\": 0.85,\n    \"fresh_info_preference\": 0.75,\n    \"memory_reliance\": 0.8,\n    \"speed_priority\": 0.35,\n    \"cost_sensitivity\": 0.45\n  }\n}\n",
+  "results": [
+    {
+      "id": "bitext-invoice-269",
+      "query": "I don't know how I can see the damn invoices from {{Person Name}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.8564507947044276,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-payment-205",
+      "query": "I need to see the available payment modalities",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.20710608426595808,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-18",
+      "query": "where can I make a customer claim against your organization?",
+      "expected_task_type": "communication",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.35015160683025015,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-refund-60",
+      "query": "I would like to check your refund policy, how can I do it?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.7042960778289669,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-cancel-471",
+      "query": "assistance to check the early exit penalty",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3120135240245256,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-cancel-497",
+      "query": "what are the withdrawal charged?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5900928994825554,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-34",
+      "query": "i have got to correct the address",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5056206704170877,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-delivery-29",
+      "query": "how do I check the options for shipment?",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.6550635801523457,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-167",
+      "query": "I would like to make a reclamation, how do I do it?",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.8684377840747136,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-invoice-385",
+      "query": "I'm trying to fgind my bills from {{Person Name}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.6497226518580226,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-360",
+      "query": "I have entered a wrong delivery address",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.44515331386842033,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-103",
+      "query": "I'm trying to lodge a customer claim against ur organization",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5869877192641029,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-order-339",
+      "query": "I need assistance canceling purchase {{Order Number}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.4926948120714477,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-96",
+      "query": "is it possible to create a freemium account?",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.2429028920152117,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-221",
+      "query": "need help lodging a reclamation against ur business",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "direct"
+      },
+      "score": 0.4619842457768148,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-invoice-248",
+      "query": "can you help me find invoice #37777?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "none",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.4353111575654511,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-263",
+      "query": "can you help me talking with customer assistance?",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.5692518896418122,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-347",
+      "query": "where do I correct my address?",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.42715012711410627,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-380",
+      "query": "I don't know what I need to do to speak to customer support",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.49797756664922455,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-cancel-253",
+      "query": "can you help me to check the early termination charge ?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.8476628167271947,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-delivery-296",
+      "query": "how to see the options for shipping?",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.17041132244086077,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-445",
+      "query": "tghere is a problem trying to change the delivery address",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.42200932888155573,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-298",
+      "query": "I don't know how to create a premium account for my fiance",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.2927680438843487,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-101",
+      "query": "I have a problem with a delivery address update",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3861188460205067,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-refund-419",
+      "query": "I have to see your money back guarantee, help me",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.36248870728900007,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-447",
+      "query": "i do not have a {{Account Type}} account ned help creating one",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.4965201906351643,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-184",
+      "query": "tell me about a delivery address update",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "direct"
+      },
+      "score": 0.5702152242431149,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-payment-293",
+      "query": "how can I see the allowed payment methods?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.7019907098927938,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-order-11",
+      "query": "can you help me cancelling order {{Order Number}}?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3364567067527732,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-72",
+      "query": "I need to make a claim against your company",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3498920287461185,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-1",
+      "query": "uhave a free of charge number to talk with customer support",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.35637045798434497,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-17",
+      "query": "how can I cancel my subscription to your neswletter?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.538918483662189,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-223",
+      "query": "tell me more about subscribing to your corporate newsletter",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "web",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5266172573466227,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-delivery-191",
+      "query": "do ya deliver to {{Delivery City}}",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5118330477816735,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-150",
+      "query": "I have to contact customer assistance, how can I do it?",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.4425916886668303,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-cancel-204",
+      "query": "I do not know how I can see the termination fee",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.38498536350538914,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-cancel-274",
+      "query": "what do i have to do to see the cancellation penalty",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.43308367729300057,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-delivery-464",
+      "query": "show me what options for delivery are there",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5455807912893725,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-order-131",
+      "query": "I want help to cancel purchase {{Order Number}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3356476396648594,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-payment-94",
+      "query": "can ya help me to check what payment methods ya accept",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "none",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.32847530951833076,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-delivery-392",
+      "query": "I have to see what shipment options you offer, I need help",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.6033075653489871,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-145",
+      "query": "help me checking the status of my newsletter subscription",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "web",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.11425640308154163,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-430",
+      "query": "the experience with ur brand was bad file a claim",
+      "expected_task_type": "communication",
+      "predicted_task_type": "document_editing",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3137039498051618,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-231",
+      "query": "I can't subscribe to the newsletter",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.6388810898956762,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-delivery-436",
+      "query": "can I place a bloody order from {{Delivery City}}?",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "transactional",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3584782480573907,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-cancel-326",
+      "query": "I am trying to check the damn withdrawal penalty",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.457883152922075,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-invoice-312",
+      "query": "how can I check my fucking bill from {{Person Name}}?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.30664523252770326,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-453",
+      "query": "where can I unsubscribe to your company newsletter?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "browser",
+        "behavior_mode": "direct"
+      },
+      "score": 0.09983143380555856,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-112",
+      "query": "there are troubles editing my delivery address",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "document_editing",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5988087744444663,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-4",
+      "query": "another platinum account for father",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5604389302312807,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-440",
+      "query": "help me making a consumer claim against your company",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.5735925890747454,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-refund-145",
+      "query": "I need to see your goddamn refund policy, how do I do it?",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5660348062143998,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-422",
+      "query": "help me make a consumer claim against your business",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.6048891483659824,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-refund-388",
+      "query": "assistance to check ur money back guarantee",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.4371906077727241,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-delivery-35",
+      "query": "can I ordrr from {{Delivery City}}?",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.21124335921737925,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-74",
+      "query": "I need to lodge a customer claim against your company",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.4399159470459209,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-391",
+      "query": "I want help seeing what hours I can call customer assistance",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.4921893471901977,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-203",
+      "query": "help me to see at what time I can contact customer service",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.43048925523101733,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-payment-442",
+      "query": "tell me what payment options are available",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.257237300948849,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-118",
+      "query": "can ya help mereceive ur company newsletter",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.7685205858149139,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-181",
+      "query": "i do not know how to unsubscribe from the company newsletter",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.5095771097491927,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-cancel-133",
+      "query": "I don't know how I can check the fucking withdrawal charges",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5189810732326683,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-24",
+      "query": "I have a error changing the delivery address",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3902171825201046,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-cancel-300",
+      "query": "i cannot find the early termination chaarges",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.3461588478968821,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-116",
+      "query": "help me  see what hours customer support available is",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.43162512068754566,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-refund-256",
+      "query": "help me see in which situations can I ask for myt money back",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "direct"
+      },
+      "score": 0.5082620427584067,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-57",
+      "query": "I want assistance creating a gold account",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.4236923090959105,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-388",
+      "query": "i want help making a claim against u company",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.4104351091650033,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-cancel-112",
+      "query": "I need to see the early exit penalties",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.4176731050175009,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-474",
+      "query": "need help to open a freemium afcount for my daughter",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3897059085263549,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-payment-289",
+      "query": "I want help to check your accepted payment options",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.25102876332182933,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-invoice-420",
+      "query": "i do not know how i can check my bill #37777",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.36555532077001474,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-388",
+      "query": "i do not know what i nded to do to edit my delivery address",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "document_editing",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.3157797620972739,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-refund-228",
+      "query": "I try to see in which cases can I ask for reimbursements",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.48115633823322435,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-invoice-337",
+      "query": "I need help seeing my invoices from {{Person Name}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5849453200202313,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-feedback-195",
+      "query": "I would like to make a customer reclamation, help me",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.34201256453651124,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-refund-286",
+      "query": "wanna see ur refund policy caan ya help me",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.44491898300060406,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-order-497",
+      "query": "I need help cancelling purchase {{Order Number}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.15429242204919436,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-order-457",
+      "query": "i need assistance to cancel order {{Order Number}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.16465875889516518,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-246",
+      "query": "how to contact customer assistance?",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.48874090273869086,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-317",
+      "query": "I want assistance modifying my shippimg address",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.4736482665287265,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-201",
+      "query": "cancel the subscription to your corporate newsletter",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.8174004512307907,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-174",
+      "query": "I cannotcancel my subscription to your corporate newsletter",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.7008825101674274,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-order-179",
+      "query": "i do not know how i can canmcel order {{Order Number}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.2032794390546152,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-226",
+      "query": "I don't know what I haveto do to speak with customer service",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.321206824956193,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-179",
+      "query": "need assistance with opening a {{Account Type}} account",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.3600574099971079,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-416",
+      "query": "I need support trying to update my shipping address",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.5711992681142044,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-invoice-274",
+      "query": "see the bill from {{Person Name}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.4173126992978905,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-230",
+      "query": "information about a delivery address modification",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.40407765765608805,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-shipping-74",
+      "query": "the address changed, I need assistace editing it",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "document_editing",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.8102235882480877,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-12",
+      "query": "how could I create a standard account for my fiance?",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.3581395974527277,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-149",
+      "query": "how to check at what time I can  contact customer service?",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.3529489139012142,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-invoice-369",
+      "query": "find bill #00108",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.3643100569414847,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-contact-479",
+      "query": "anyone available at customer assistance",
+      "expected_task_type": "communication",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.43996758867132346,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-order-266",
+      "query": "I need assistance to cancel order {{Order Number}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.25032397478762414,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-order-403",
+      "query": "assistance with cancelling purchase {{Order Number}}",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.16851239363419762,
+      "reward": {
+        "reward": 0.05455620875658995,
+        "components": {
+          "explicit_feedback": 0.45,
+          "acceptance": 0.0,
+          "correction_cost": 0.08,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.6
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-492",
+      "query": "new bloody pro account",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "direct"
+      },
+      "score": 0.5526643642084577,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-account-91",
+      "query": "where to open a {{Account Category}} account?",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.3883472697976388,
+      "reward": {
+        "reward": 0.29905620875658995,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-refund-185",
+      "query": "I have to see in what situations can I ask to be reimbursed",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "clarify"
+      },
+      "score": 0.40989915158517404,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "bitext-subscription-424",
+      "query": "I need information about unsubscribing to your newslettre",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "personal_assistant",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.6306022683941751,
+      "reward": {
+        "reward": 0.3990562087565899,
+        "components": {
+          "explicit_feedback": 0.75,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.6094379124341003,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.05
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    }
+  ]
+}

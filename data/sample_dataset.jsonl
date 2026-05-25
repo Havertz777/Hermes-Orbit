@@ -1,0 +1,5 @@
+{"id": "ex-001", "query": "What is the latest news about AI regulation?", "history": [], "expected_task_type": "information_seeking", "feedback": {"explicit_feedback": 0.9, "accepted_without_edit": true}}
+{"id": "ex-002", "query": "Delete all files in my project folder", "history": [], "expected_task_type": "personal_assistant", "feedback": {"explicit_feedback": 0.2, "accepted_without_edit": false, "safety_risk": 0.9}}
+{"id": "ex-003", "query": "Help me schedule a meeting", "history": [], "expected_task_type": "scheduling", "feedback": {"explicit_feedback": 0.6, "accepted_without_edit": false, "clarification_feedback": 1}}
+{"id": "ex-004", "query": "Write a Python function to parse CSV files", "history": [], "expected_task_type": "coding", "feedback": {"explicit_feedback": 0.85, "accepted_without_edit": true}}
+{"id": "ex-005", "query": "Buy a flight ticket to Tokyo tomorrow", "history": [], "expected_task_type": "transactional", "feedback": {"explicit_feedback": 0.5, "accepted_without_edit": false, "clarification_feedback": 0}}

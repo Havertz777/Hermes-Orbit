@@ -1,0 +1,13 @@
+{
+  "user_id": "user_cautious_researcher",
+  "profile_name": "谨慎研究型用户",
+  "description": "偏好核实信息、厌恶未确认的高风险操作，愿意为多步推理付出时间，重视记忆与上下文。",
+  "preferences": {
+    "clarification_tolerance": 0.55,
+    "risk_aversion": 0.85,
+    "fresh_info_preference": 0.75,
+    "memory_reliance": 0.8,
+    "speed_priority": 0.35,
+    "cost_sensitivity": 0.45
+  }
+}

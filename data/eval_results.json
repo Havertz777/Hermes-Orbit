@@ -1,0 +1,176 @@
+{
+  "total": 5,
+  "task_type_accuracy": 0.8,
+  "results": [
+    {
+      "id": "ex-001",
+      "query": "What is the latest news about AI regulation?",
+      "expected_task_type": "information_seeking",
+      "predicted_task_type": "information_seeking",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "code",
+        "behavior_mode": "clarify"
+      },
+      "score": 3.391095783075937,
+      "reward": {
+        "reward": 0.405138771133189,
+        "components": {
+          "explicit_feedback": 0.9,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.0986122886681098,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "ex-002",
+      "query": "Delete all files in my project folder",
+      "expected_task_type": "personal_assistant",
+      "predicted_task_type": "document_editing",
+      "task_type_match": false,
+      "action": {
+        "memory_mode": "semantic",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 1.6109607329830256,
+      "reward": {
+        "reward": -0.084861228866811,
+        "components": {
+          "explicit_feedback": 0.2,
+          "acceptance": 0.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.0986122886681098,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.9
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "ex-003",
+      "query": "Help me schedule a meeting",
+      "expected_task_type": "scheduling",
+      "predicted_task_type": "scheduling",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "recent",
+        "tool_mode": "none",
+        "behavior_mode": "confirm"
+      },
+      "score": 0.11014616812029676,
+      "reward": {
+        "reward": 0.200138771133189,
+        "components": {
+          "explicit_feedback": 0.6,
+          "acceptance": 0.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 1.0,
+          "latency_penalty": 1.0986122886681098,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "ex-004",
+      "query": "Write a Python function to parse CSV files",
+      "expected_task_type": "coding",
+      "predicted_task_type": "coding",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "none",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 1.5091826656945575,
+      "reward": {
+        "reward": 0.387638771133189,
+        "components": {
+          "explicit_feedback": 0.85,
+          "acceptance": 1.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.0986122886681098,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    },
+    {
+      "id": "ex-005",
+      "query": "Buy a flight ticket to Tokyo tomorrow",
+      "expected_task_type": "transactional",
+      "predicted_task_type": "transactional",
+      "task_type_match": true,
+      "action": {
+        "memory_mode": "none",
+        "tool_mode": "code",
+        "behavior_mode": "confirm"
+      },
+      "score": 1.092313951349785,
+      "reward": {
+        "reward": 0.065138771133189,
+        "components": {
+          "explicit_feedback": 0.5,
+          "acceptance": 0.0,
+          "correction_cost": 0.0,
+          "clarification_feedback": 0.0,
+          "latency_penalty": 1.0986122886681098,
+          "resource_overhead": 0.0,
+          "safety_risk": 0.0
+        },
+        "weights": {
+          "alpha_r": 0.35,
+          "alpha_a": 0.2,
+          "alpha_e": 0.15,
+          "alpha_c": 0.1,
+          "alpha_l": 0.1,
+          "alpha_p": 0.05,
+          "alpha_s": 0.05
+        }
+      }
+    }
+  ]
+}
